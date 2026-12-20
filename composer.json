@@ -1,0 +1,7 @@
+{
+    "name": "zaidaltaleb3-tech/inventory-lab",
+    "require": {
+        "php": "^8.3",
+        "illuminate/database": "^12.0"
+    }
+}

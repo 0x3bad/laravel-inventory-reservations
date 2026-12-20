@@ -1,0 +1,13 @@
+name: PostgreSQL reservation tests
+on: [push, pull_request, workflow_dispatch]
+permissions:
+  contents: read
+jobs:
+  concurrency:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - run: docker compose up --build --exit-code-from lab
+      - if: always()
+        run: docker compose down

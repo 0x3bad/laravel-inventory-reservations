@@ -1,0 +1,7 @@
+Mode       Attempts  Stock Reserved Sold-out  Left       ms
+unlocked         20      2       20        0     1    407.8
+locked           20      2        2       18     0    395.3
+unlocked        100     10      100        0     1    457.2
+locked          100     10       10       90     0    466.9
+unlocked       1000     50      382      618     0   1592.2
+locked         1000     50       50      950     0   1728.6

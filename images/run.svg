@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="212" height="34" viewBox="0 0 212 34">
+  <title>RUN · DOCKER COMPOSE</title>
+  <path fill="#343b45" d="M0 2h76v30H0z"/>
+  <path fill="#1262bd" d="M76 2h136v30H76z"/>
+  <g text-anchor="middle" font-family="Arial, sans-serif" font-size="11" letter-spacing="1" fill="#fff">
+    <text x="38" y="21">RUN</text>
+    <text x="144" y="21" font-weight="bold">DOCKER COMPOSE</text>
+  </g>
+</svg>
